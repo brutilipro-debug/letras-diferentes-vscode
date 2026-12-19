@@ -1,0 +1,81 @@
+{
+  "categories": [
+    "Other"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "category": "Letras Diferentes",
+        "command": "letrasDiferentes.negrito",
+        "title": "Converter seleção para negrito (𝐧𝐞𝐠𝐫𝐢𝐭𝐨)"
+      },
+      {
+        "category": "Letras Diferentes",
+        "command": "letrasDiferentes.italico",
+        "title": "Converter seleção para itálico (𝑖𝑡𝑎𝑙𝑖𝑐𝑜)"
+      },
+      {
+        "category": "Letras Diferentes",
+        "command": "letrasDiferentes.monospace",
+        "title": "Converter seleção para monospace (𝚖𝚘𝚗𝚘𝚜𝚙𝚊𝚌𝚎)"
+      },
+      {
+        "category": "Letras Diferentes",
+        "command": "letrasDiferentes.circulo",
+        "title": "Converter seleção para letras em círculo (ⓒⓘⓡⓒⓤⓛⓞ)"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "letrasDiferentes.negrito",
+          "group": "modification",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "letrasDiferentes.italico",
+          "group": "modification",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "letrasDiferentes.monospace",
+          "group": "modification",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "letrasDiferentes.circulo",
+          "group": "modification",
+          "when": "editorHasSelection"
+        }
+      ]
+    }
+  },
+  "description": "Converta o texto selecionado para letras diferentes em Unicode: negrito, itálico, monospace e letras em círculo, direto no editor. Sem rede e sem telemetria.",
+  "displayName": "Letras Diferentes — Texto Estilizado",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "homepage": "https://utiliprobr.com",
+  "icon": "icon.png",
+  "keywords": [
+    "letras diferentes",
+    "texto estilizado",
+    "unicode",
+    "negrito",
+    "italico",
+    "monospace",
+    "portugues"
+  ],
+  "license": "MIT",
+  "main": "./extension.js",
+  "name": "letras-diferentes-texto-estilizado",
+  "publisher": "prismafloor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brutilipro-debug/letras-diferentes-vscode.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "version": "1.0.0"
+}
